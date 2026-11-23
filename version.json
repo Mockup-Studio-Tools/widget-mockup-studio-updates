@@ -1,15 +1,15 @@
 {
-  "version": "1.13.2",
+  "version": "1.15.0",
   "minVersion": "1.0.0",
-  "date": "2026-11-13",
+  "date": "2026-11-23",
   "notes": [
-    "Blockiert eine andere Chrome-Erweiterung wie Grips „Seite bearbeiten“, erklärt die Seitenleiste jetzt Ursache und Lösung (Website-Zugriff der anderen Erweiterung auf „Wenn Sie auf die Erweiterung klicken“ stellen)",
-    "Geführter Start (1.13.0): Solange „Seite bearbeiten“ nicht geklickt ist, sind „Widgets einbauen“ und „Demo speichern“ ausgegraut, ein Hinweis führt zum Button",
-    "Neu im Zahnrad-Menü (1.12.0): Fehler melden (vorbereitete Mail mit Screenshot) und Wünsche oder Feedback (Kommentar in Confluence)"
+    "Neu für Produktseiten: „Product Stars“ (Sterne mit Note und Anzahl, z. B. unter dem Produkttitel) und „Product Review List“ (Bewertungsliste mit Verteilung und Filter), mit Beispiel-Produktbewertungen",
+    "Als PDF speichern (1.14.0): die ganze Seite als PDF zum Verschicken an Kunden; Screenshot jetzt auch in der Desktop-Ansicht",
+    "Blockiert eine andere Chrome-Erweiterung wie Grips „Seite bearbeiten“, erklärt die Seitenleiste Ursache und Lösung (1.13.2)"
   ],
   "notes_en": [
-    "If another Chrome extension such as Grips blocks \"Edit page\", the side panel now explains the cause and the fix (set the other extension's site access to \"When you click the extension\")",
-    "Guided start (1.13.0): until \"Edit page\" is clicked, \"Add widgets\" and \"Save demo\" are greyed out and a hint leads to the button",
-    "New in the gear menu (1.12.0): report a bug (prepared email with screenshot) and requests or feedback (comment in Confluence)"
+    "New for product pages: \"Product Stars\" (stars with rating and count, e.g. below the product title) and \"Product Review List\" (review list with distribution and filter), with sample product reviews",
+    "Save as PDF (1.14.0): the whole page as a PDF for sending to customers; screenshots now also in desktop view",
+    "If another Chrome extension such as Grips blocks \"Edit page\", the side panel explains the cause and the fix (1.13.2)"
   ]
 }
