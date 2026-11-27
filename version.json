@@ -1,15 +1,17 @@
 {
-  "version": "1.15.0",
+  "version": "1.16.0",
   "minVersion": "1.0.0",
-  "date": "2026-11-23",
+  "date": "2026-11-26",
   "notes": [
-    "Neu für Produktseiten: „Product Stars“ (Sterne mit Note und Anzahl, z. B. unter dem Produkttitel) und „Product Review List“ (Bewertungsliste mit Verteilung und Filter), mit Beispiel-Produktbewertungen",
-    "Als PDF speichern (1.14.0): die ganze Seite als PDF zum Verschicken an Kunden; Screenshot jetzt auch in der Desktop-Ansicht",
-    "Blockiert eine andere Chrome-Erweiterung wie Grips „Seite bearbeiten“, erklärt die Seitenleiste Ursache und Lösung (1.13.2)"
+    "Mehrere Customer Voice nebeneinander in einer Reihe (mobil untereinander), jedes mit eigener Bewertung",
+    "Trusted Stars unter dem mobilen Header als deutlich schmalere Zeile",
+    "Einstellungen von Trustbadge Card, Trustbadge Horizontal und Trustbadge AI+ direkt in den Widget-Karten der Liste",
+    "Neu für Produktseiten (1.15.0): „Product Stars“ und „Product Review List“ mit Beispiel-Produktbewertungen"
   ],
   "notes_en": [
-    "New for product pages: \"Product Stars\" (stars with rating and count, e.g. below the product title) and \"Product Review List\" (review list with distribution and filter), with sample product reviews",
-    "Save as PDF (1.14.0): the whole page as a PDF for sending to customers; screenshots now also in desktop view",
-    "If another Chrome extension such as Grips blocks \"Edit page\", the side panel explains the cause and the fix (1.13.2)"
+    "Several Customer Voice widgets side by side in one row (stacked on mobile), each with its own review",
+    "Trusted Stars below the mobile header take up a much slimmer row",
+    "Settings for Trustbadge Card, Trustbadge Horizontal and Trustbadge AI+ right in the widget cards of the list",
+    "New for product pages (1.15.0): \"Product Stars\" and \"Product Review List\" with sample product reviews"
   ]
 }
