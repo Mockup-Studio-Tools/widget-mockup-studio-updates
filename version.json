@@ -1,17 +1,17 @@
 {
-  "version": "1.16.0",
+  "version": "1.16.1",
   "minVersion": "1.0.0",
-  "date": "2026-11-26",
+  "date": "2026-11-27",
   "notes": [
-    "Mehrere Customer Voice nebeneinander in einer Reihe (mobil untereinander), jedes mit eigener Bewertung",
-    "Trusted Stars unter dem mobilen Header als deutlich schmalere Zeile",
-    "Einstellungen von Trustbadge Card, Trustbadge Horizontal und Trustbadge AI+ direkt in den Widget-Karten der Liste",
-    "Neu für Produktseiten (1.15.0): „Product Stars“ und „Product Review List“ mit Beispiel-Produktbewertungen"
+    "Trusted Stars unter dem mobilen Header: nur noch so hoch wie die Sterne und in der Farbe des Headers",
+    "„Cookie-Banner ausblenden“ erkennt jetzt auch consentmanager; offene Banner und Popups verschieben die Sterne nicht mehr",
+    "Mehrere Customer Voice nebeneinander, jedes mit eigener Bewertung (1.16.0)",
+    "Einstellungen der Trustbadges und des Trustbadge AI+ direkt in den Widget-Karten (1.16.0)"
   ],
   "notes_en": [
-    "Several Customer Voice widgets side by side in one row (stacked on mobile), each with its own review",
-    "Trusted Stars below the mobile header take up a much slimmer row",
-    "Settings for Trustbadge Card, Trustbadge Horizontal and Trustbadge AI+ right in the widget cards of the list",
-    "New for product pages (1.15.0): \"Product Stars\" and \"Product Review List\" with sample product reviews"
+    "Trusted Stars below the mobile header: only as tall as the stars and in the header colour",
+    "\"Hide cookie banner\" now also covers consentmanager; open banners and pop-ups no longer push the stars down",
+    "Several Customer Voice widgets side by side, each with its own review (1.16.0)",
+    "Trustbadge and Trustbadge AI+ settings right in the widget cards (1.16.0)"
   ]
 }
